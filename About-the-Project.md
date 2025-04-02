@@ -60,3 +60,7 @@ Every file tells a story. Every module has a reason.
 ---
 
 Let’s build more.
+
+---
+
+![Built in under 24 hours](https://img.shields.io/badge/Built%20in-Under%2024%20Hours-blueviolet?style=for-the-badge)
