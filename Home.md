@@ -48,3 +48,7 @@ If you're building your portfolio, running experiments, or preparing for the rea
 ---
 
 🚦 Ready? Let’s start by [**Getting the Dataset →**](./Getting-the-Dataset)
+
+
+---
+⏱️ Built end-to-end in less than 24 hours.
